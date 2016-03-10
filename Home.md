@@ -7,3 +7,8 @@ Criar um arquivo vazio, pode ser no bloco de notas, com o nome **shoppvel.sqlite
 ## Criando as migrations
 
  php artisan make:migration create_categorias_table --create=categorias
+
+### Executando as migrações
+
+php artisan migrate:install
+php artisan migrate
