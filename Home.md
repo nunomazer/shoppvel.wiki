@@ -1,5 +1,9 @@
 Welcome to the shoppvel wiki!
 
+## Criar o banco
+
+Criar um arquivo vazio, pode ser no bloco de notas, com o nome **shoppvel.sqlite** na pasta `storage`
+
 ## Criando as migrations
 
  php artisan make:migration create_categorias_table --create=categorias
