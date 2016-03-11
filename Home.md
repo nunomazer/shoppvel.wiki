@@ -12,3 +12,7 @@ Criar um arquivo vazio, pode ser no bloco de notas, com o nome **shoppvel.sqlite
 
     php artisan migrate:install
     php artisan migrate
+
+## Criando os modelos
+
+ php artisan make:model Models\\Categoria
