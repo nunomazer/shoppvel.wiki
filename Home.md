@@ -27,4 +27,6 @@ Para ter variáveis que são compartilhadas em todas as visões crie injete-as p
         View::share ( 'categorias', $categorias );
     }
 
-## [[PagSeguro]]
+## PagSeguro
+
+Documentação auxiliando o entendimento da integração com o serviço [[PagSeguro]].
